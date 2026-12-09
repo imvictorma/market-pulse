@@ -1,61 +1,61 @@
 {
-  "report_date": "2026-12-07",
-  "generated_at": "2026-12-08T16:23:46+08:00",
+  "report_date": "2026-12-08",
+  "generated_at": "2026-12-09T15:46:49+08:00",
   "timezone": "Asia/Shanghai",
   "market": {
     "ndx": {
       "ticker": "^NDX",
-      "value": 26454.18,
-      "daily_return": -1.64,
-      "as_of": "2026-12-07",
+      "value": 26691.38,
+      "daily_return": 0.9,
+      "as_of": "2026-12-08",
       "source": "Yahoo Finance",
       "freshness_status": "fresh",
       "error": null
     },
     "spx": {
       "ticker": "^GSPC",
-      "value": 7222.54,
-      "daily_return": -1.02,
-      "as_of": "2026-12-07",
+      "value": 7257.08,
+      "daily_return": 0.48,
+      "as_of": "2026-12-08",
       "source": "Yahoo Finance",
       "freshness_status": "fresh",
       "error": null
     },
     "qqq": {
       "ticker": "QQQ",
-      "value": 644.16,
-      "daily_return": -1.57,
-      "as_of": "2026-12-07",
+      "value": 649.73,
+      "daily_return": 0.86,
+      "as_of": "2026-12-08",
       "source": "Yahoo Finance",
       "freshness_status": "fresh",
       "error": null,
-      "return_5d": -2.13,
-      "return_20d": -1.82,
-      "rsi": 42.54,
-      "ma200": 685.4,
-      "ma200_dev": -6.02
+      "return_5d": -3.03,
+      "return_20d": -4.36,
+      "rsi": 44.47,
+      "ma200": 685.65,
+      "ma200_dev": -5.24
     },
     "vxn": {
       "ticker": "^VXN",
-      "value": 32.44,
-      "daily_return": 6.96,
-      "as_of": "2026-12-07",
+      "value": 30.5,
+      "daily_return": -5.98,
+      "as_of": "2026-12-08",
       "source": "Yahoo Finance",
       "freshness_status": "fresh",
       "error": null,
-      "daily_change": 2.11,
-      "percentile": 96.3,
+      "daily_change": -1.94,
+      "percentile": 94.8,
       "percentile_window": "756 个交易日"
     },
     "us10y": {
       "ticker": "^TNX",
       "value": 5.0,
-      "daily_return": -0.36,
-      "as_of": "2026-12-07",
+      "daily_return": 0.0,
+      "as_of": "2026-12-08",
       "source": "Yahoo Finance",
       "freshness_status": "fresh",
       "error": null,
-      "daily_change": -0.018,
+      "daily_change": 0.0,
       "unit": "%"
     }
   },
@@ -64,7 +64,7 @@
       "value": 20.1,
       "percentile": 37.5,
       "as_of": "2026-08-17",
-      "source": "ChartRow Nasdaq-100 P/E (automatic); percentile 配置回退（历史 N=7<30，2026-07-27)（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）",
+      "source": "ChartRow Nasdaq-100 P/E (automatic); percentile 配置回退（历史 N=7<30，2026-07-27)（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）",
       "freshness_status": "stale",
       "percentile_window": "配置回退（历史 N=7<30，2026-07-27)",
       "percentile_as_of": "2026-07-27",
@@ -74,15 +74,15 @@
       "value": 30.8,
       "percentile": 96.7,
       "as_of": "2026-08-17",
-      "source": "ChartRow Nasdaq-100 P/E (automatic); percentile 配置回退（历史 N=7<30，2026-07-27)（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）",
+      "source": "ChartRow Nasdaq-100 P/E (automatic); percentile 配置回退（历史 N=7<30，2026-07-27)（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）（回退）",
       "freshness_status": "stale",
       "percentile_window": "配置回退（历史 N=7<30，2026-07-27)",
       "percentile_as_of": "2026-07-27",
       "error": "ValueError: ChartRow PE values not found"
     },
     "cnn_fear_greed": {
-      "value": 31.9714285714286,
-      "as_of": "2026-12-08",
+      "value": 30.6285714285714,
+      "as_of": "2026-12-09",
       "rating": "fear",
       "source": "CNN Fear & Greed public API",
       "freshness_status": "fresh",
@@ -90,35 +90,35 @@
     },
     "naaim": {
       "value": 89.57,
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "source": "NAAIM official embeddable number (retrieved)",
       "freshness_status": "fresh",
       "error": null
     },
     "us10y_score": {
       "value": 35.0,
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "source": "^TNX 自动评分（当前 5.00%）",
       "freshness_status": "fresh",
       "error": null
     }
   },
   "model": {
-    "score": 55.9,
+    "score": 55.6,
     "state": "正常",
     "multiplier": 1.0,
     "tone": "normal",
     "dimensions": {
       "valuation": 40.3,
-      "sentiment": 85.0,
-      "trend": 78.7,
+      "sentiment": 84.6,
+      "trend": 77.8,
       "positioning": 10.4,
       "macro": 35.0
     },
     "ma200_score": 100.0,
     "missing_dimensions": []
   },
-  "summary": "大盘今日相对更强；市场处于正常区间，模型参考定投倍率为 1x。",
+  "summary": "科技股今日跑赢大盘；市场处于正常区间，模型参考定投倍率为 1x。",
   "alerts": [],
   "fetch_failures": [
     "PE: ValueError: ChartRow PE values not found"
